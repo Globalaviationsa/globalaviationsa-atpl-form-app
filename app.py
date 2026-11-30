@@ -18,9 +18,11 @@ TEMPLATE_MAP = {
     "Jan_2026": "Application ATPL Fillable_Jan_2026_3rd_Trimester.pdf",
     "Mar_2026": "Application ATPL Fillable_Mar_2026_3rd_Trimester.pdf",
     "Mar_A3_2026": "Application ATPL Fillable_Aegean_2026_3rd_Trimester.pdf",
-    "May_2026": "Application ATPL Fillable_May_2026_2nd_Trimester.pdf",
+    "May_2026": "Application ATPL Fillable_May_2026_3rd_Trimester.pdf",
     "Jun_2026": "Application ATPL Fillable_June_2026_2nd_Trimester.pdf",
-    "Sep_2026": "Application ATPL Fillable_Sep_2026_1st_Trimester.pdf"
+    "Sep_2026": "Application ATPL Fillable_Sep_2026_1st_Trimester.pdf",
+    "Oct_2026": "Application ATPL Fillable_Oct_2026_1st_Trimester.pdf",
+    "Nov_2026": "Application ATPL Fillable_Nov_2026_1st_Trimester.pdf"
 }
 OUTPUT_DIR = "filled_pdfs"
 
